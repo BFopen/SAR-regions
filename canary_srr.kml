@@ -1,0 +1,15 @@
+<?xml version="1.0" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Custom Region</name>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-13.1667,27.6667,0 -12.5,30.0,0 -15.1667,31.5833,0 -17.4167,31.65,0 -20.0,30.0,0 -25.0,30.0,0 -25.0,25.0,0 -19.0,19.0,0 -17.0667,20.7833,0 -13.1667,27.6667,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>
